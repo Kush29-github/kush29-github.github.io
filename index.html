@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kush Vyas — Backend Developer &amp; Data Analyst</title>
+  <meta name="description" content="Portfolio of Kush Vyas — aspiring IT professional specializing in web development, backend systems and data analysis. Based in Vadodara, Gujarat." />
+
+  <!-- Fonts: Space Grotesk (display/body) + JetBrains Mono (code accents) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>⚡</text></svg>" />
+</head>
+<body>
+
+  <!-- ============ BACKGROUND LAYERS (grid + gradient blobs) ============ -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="blob blob-1" aria-hidden="true"></div>
+  <div class="blob blob-2" aria-hidden="true"></div>
+  <div class="blob blob-3" aria-hidden="true"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-inner container">
+      <a href="#hero" class="logo mono">&lt;KV /&gt;</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certs" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Dark / light mode toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark / light mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+
+        <!-- Mobile hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <p class="hero-kicker mono reveal">// Hello, world — I am</p>
+
+        <h1 class="hero-name reveal delay-1">
+          Kush <span class="grad-text">Vyas</span>
+        </h1>
+
+        <p class="hero-role mono reveal delay-2">
+          <span class="typed-prefix">&gt;_</span>
+          <span id="typewriter"></span><span class="cursor">|</span>
+        </p>
+
+        <p class="hero-intro reveal delay-3">
+          Aspiring IT professional crafting reliable backend systems, clean REST APIs
+          and data stories that drive decisions — turning raw records into
+          real-world insight.
+        </p>
+
+        <div class="hero-cta reveal delay-4">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          <a href="Kush_Vyas_CV.pdf" class="btn btn-outline" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download CV
+          </a>
+        </div>
+
+        <ul class="hero-socials reveal delay-5">
+          <li>
+            <a href="https://www.linkedin.com/in/kush-s-vyas/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:kushv009@gmail.com" aria-label="Email" title="kushv009@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="tel:+919099496094" aria-label="Phone" title="+91 90994 96094">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll to about section">
+        <span class="mono">scroll</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container">
+        <p class="section-kicker mono reveal">01. whoami</p>
+        <h2 class="section-title reveal">About <span class="grad-text">Me</span></h2>
+
+        <div class="about-grid">
+          <!-- Photo placeholder -->
+          <div class="about-photo reveal">
+            <div class="photo-frame">
+              <img src="assets/kush.jpg" alt="Kush Vyas" class="photo-img" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="about-text reveal delay-1">
+            <p>
+              I'm a <strong>B.E. Information Technology</strong> graduate from Vadodara with a
+              simple obsession: building things that work, and understanding <em>why</em> they work.
+              My sweet spot sits at the intersection of two worlds — <strong>web &amp; backend
+              development</strong>, where I design REST APIs and CRUD systems with Flask, Node.js and
+              MySQL, and <strong>data analytics</strong>, where I use Python, pandas and SQL to pull
+              meaningful signals out of thousands of raw records.
+            </p>
+            <p>
+              Whether it's analyzing <strong>9,000+ sales transactions</strong> for revenue trends or
+              wiring up a clean API from scratch, I bring the same mindset: strong fundamentals,
+              readable code, and a genuine drive to keep learning. I'm looking for a challenging
+              environment where I can contribute to real products while growing both professionally
+              and personally.
+            </p>
+
+            <!-- Quick stats with animated counters -->
+            <div class="stats-row">
+              <div class="stat">
+                <span class="stat-num grad-text mono" data-count="9000" data-suffix="+">0</span>
+                <span class="stat-label">Records Analyzed</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num grad-text mono" data-count="700" data-suffix="+">0</span>
+                <span class="stat-label">Students Surveyed</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num grad-text mono" data-count="4" data-suffix="">0</span>
+                <span class="stat-label">Projects Built</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num grad-text mono" data-count="15" data-suffix="+">0</span>
+                <span class="stat-label">Technologies</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section">
+      <div class="container">
+        <p class="section-kicker mono reveal">02. tech_stack</p>
+        <h2 class="section-title reveal">Skills &amp; <span class="grad-text">Tools</span></h2>
+
+        <div class="skills-grid">
+          <div class="glass-card skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon icon-cyan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+              <h3>Programming &amp; Development</h3>
+            </div>
+            <ul class="chips">
+              <li>Python</li><li>JavaScript</li><li>C</li><li>C++</li>
+              <li>HTML</li><li>CSS</li><li>Node.js</li><li>Dart</li>
+            </ul>
+          </div>
+
+          <div class="glass-card skill-card reveal delay-1">
+            <div class="skill-head">
+              <span class="skill-icon icon-violet">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+              </span>
+              <h3>Web &amp; Backend</h3>
+            </div>
+            <ul class="chips">
+              <li>REST APIs</li><li>Flask</li><li>CRUD Operations</li><li>Backend Systems</li>
+            </ul>
+          </div>
+
+          <div class="glass-card skill-card reveal delay-2">
+            <div class="skill-head">
+              <span class="skill-icon icon-emerald">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+              </span>
+              <h3>Databases</h3>
+            </div>
+            <ul class="chips">
+              <li>MySQL</li><li>MongoDB</li>
+            </ul>
+          </div>
+
+          <div class="glass-card skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon icon-cyan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+              </span>
+              <h3>Data &amp; Analytics</h3>
+            </div>
+            <ul class="chips">
+              <li>SQL</li><li>Excel</li><li>pandas</li><li>numpy</li>
+              <li>matplotlib</li><li>seaborn</li>
+            </ul>
+          </div>
+
+          <div class="glass-card skill-card reveal delay-1">
+            <div class="skill-head">
+              <span class="skill-icon icon-violet">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </span>
+              <h3>Tools</h3>
+            </div>
+            <ul class="chips">
+              <li>VS Code</li><li>Git &amp; GitHub</li><li>Postman</li>
+              <li>Figma</li><li>MS Visio</li>
+            </ul>
+          </div>
+
+          <div class="glass-card skill-card reveal delay-2">
+            <div class="skill-head">
+              <span class="skill-icon icon-emerald">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4c0 .74-.2 1.43-.55 2.03A4 4 0 0 1 18 12a4 4 0 0 1-2 3.46V16a4 4 0 0 1-8 0v-.54A4 4 0 0 1 6 12a4 4 0 0 1 2.55-3.97A4 4 0 0 1 8 6a4 4 0 0 1 4-4z"/><path d="M12 8v8"/></svg>
+              </span>
+              <h3>AI Tools</h3>
+            </div>
+            <ul class="chips">
+              <li>Cursor</li><li>Builder.io</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <p class="section-kicker mono reveal">03. builds</p>
+        <h2 class="section-title reveal">Featured <span class="grad-text">Projects</span></h2>
+
+        <div class="projects-grid">
+
+          <article class="glass-card project-card reveal">
+            <div class="project-top">
+              <span class="project-icon icon-cyan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+              </span>
+              <span class="project-num mono">/01</span>
+            </div>
+            <h3>Sales &amp; Customer Insights Analysis</h3>
+            <p class="project-desc">
+              End-to-end analysis of <strong>9,000+ sales records</strong> uncovering revenue,
+              profit and regional trends. Built cleaning pipelines, exploratory visualizations
+              and SQL summaries to surface actionable business insights.
+            </p>
+            <ul class="project-highlights">
+              <li>Cleaned &amp; transformed raw sales data with pandas</li>
+              <li>Visualized revenue / profit trends across regions</li>
+              <li>Wrote SQL queries for segment-level aggregation</li>
+            </ul>
+            <ul class="chips tags">
+              <li>Python</li><li>Pandas</li><li>Matplotlib</li><li>SQL</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://kush29-github.github.io/sales-insights-analysis/" target="_blank" rel="noopener" class="btn btn-mini btn-ghost">Live Demo</a>
+              <a href="https://github.com/Kush29-github/sales-insights-analysis" target="_blank" rel="noopener" class="btn btn-mini btn-outline">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.91c.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.13v3.16c0 .3.2.67.8.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal delay-1">
+            <div class="project-top">
+              <span class="project-icon icon-violet">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </span>
+              <span class="project-num mono">/02</span>
+            </div>
+            <h3>Youth Digital Behavior &amp; Social Media Analytics</h3>
+            <p class="project-desc">
+              Behavioral study of <strong>700+ students</strong> exploring how screen time
+              correlates with sleep quality and academic performance, visualized through
+              statistical plots and correlation heatmaps.
+            </p>
+            <ul class="project-highlights">
+              <li>Designed survey dataset &amp; cleaned responses</li>
+              <li>Correlation analysis: screen time × sleep × grades</li>
+              <li>Communicated findings with seaborn visualizations</li>
+            </ul>
+            <ul class="chips tags">
+              <li>Python</li><li>Pandas</li><li>Seaborn</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://kush29-github.github.io/youth-digital-behavior-analytics/" target="_blank" rel="noopener" class="btn btn-mini btn-ghost">Live Demo</a>
+              <a href="https://github.com/Kush29-github/youth-digital-behavior-analytics" target="_blank" rel="noopener" class="btn btn-mini btn-outline">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.91c.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.13v3.16c0 .3.2.67.8.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal delay-2">
+            <div class="project-top">
+              <span class="project-icon icon-emerald">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </span>
+              <span class="project-num mono">/03</span>
+            </div>
+            <h3>Book Management System</h3>
+            <p class="project-desc">
+              RESTful backend with full <strong>CRUD APIs</strong> for managing a book catalog,
+              including search and filtering endpoints — built with Flask on MySQL and tested
+              end-to-end with Postman.
+            </p>
+            <ul class="project-highlights">
+              <li>Designed relational schema in MySQL</li>
+              <li>Built create / read / update / delete endpoints</li>
+              <li>Implemented search &amp; filter query params</li>
+            </ul>
+            <ul class="chips tags">
+              <li>Flask</li><li>MySQL</li><li>Postman</li><li>REST</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="btn btn-mini btn-ghost link-pending" aria-disabled="true">Live Demo</a>
+              <a href="#" class="btn btn-mini btn-outline link-pending" aria-disabled="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.91c.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.13v3.16c0 .3.2.67.8.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal delay-3">
+            <div class="project-top">
+              <span class="project-icon icon-cyan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 12h8M12 8v8"/></svg>
+              </span>
+              <span class="project-num mono">/04</span>
+            </div>
+            <h3>Amie — AI Flashcard App</h3>
+            <p class="project-desc">
+              Complete <strong>UI/UX design</strong> for an AI-powered flashcard learning app,
+              featuring Gemini AI integration flows, onboarding screens and a modern
+              study-session experience — designed in Figma.
+            </p>
+            <ul class="project-highlights">
+              <li>End-to-end user flows &amp; wireframes</li>
+              <li>Gemini AI card-generation experience</li>
+              <li>Consistent design system &amp; components</li>
+            </ul>
+            <ul class="chips tags">
+              <li>Figma</li><li>UI/UX</li><li>Gemini AI</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="btn btn-mini btn-ghost link-pending" aria-disabled="true">Live Demo</a>
+              <a href="#" class="btn btn-mini btn-outline link-pending" aria-disabled="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.91c.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.13v3.16c0 .3.2.67.8.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section id="education" class="section">
+      <div class="container">
+        <p class="section-kicker mono reveal">04. education</p>
+        <h2 class="section-title reveal">Education <span class="grad-text">Timeline</span></h2>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <span class="timeline-date mono">Aug 2021 — 2025</span>
+              <h3>B.E. in Information Technology</h3>
+              <p class="timeline-place">Sardar Vallabhbhai Patel Institute of Technology (SVIT) · GTU · Vasad</p>
+              <p class="timeline-note">CGPA: <strong class="grad-text">7.39</strong> — Relevant courses: Java, Data Structures, Algorithms &amp; Analysis, Mobile Application Development, C++.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal delay-1">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <span class="timeline-date mono">Aug 2019 — Aug 2021</span>
+              <h3>Higher Secondary Certificate (HSC)</h3>
+              <p class="timeline-place">Parth School · Vadodara</p>
+              <p class="timeline-note">Percentage: <strong class="grad-text">73%</strong> — Foundation in mathematics and science that sparked an interest in computing.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal delay-2">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <span class="timeline-date mono">July 2019</span>
+              <h3>Secondary School Certificate (SSC)</h3>
+              <p class="timeline-place">Bright Day School · Vadodara</p>
+              <p class="timeline-note">Percentage: <strong class="grad-text">75%</strong> — Completed secondary education with a strong academic record.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COURSES & CERTIFICATIONS ============ -->
+    <section id="certs" class="section">
+      <div class="container">
+        <p class="section-kicker mono reveal">05. certifications</p>
+        <h2 class="section-title reveal">Courses &amp; <span class="grad-text">Certifications</span></h2>
+
+        <div class="certs-grid">
+          <div class="glass-card cert-card reveal">
+            <span class="cert-badge icon-cyan">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.83 17 22l-5-3-5 3 1.52-9.17"/></svg>
+            </span>
+            <div>
+              <span class="cert-date mono">Apr — Jun 2025</span>
+              <h3>Web Development</h3>
+              <p>Hands-on training covering modern front-end fundamentals, responsive layouts,
+                 JavaScript interactivity and backend integration — building complete,
+                 deployable web applications.</p>
+            </div>
+          </div>
+
+          <div class="glass-card cert-card reveal delay-1">
+            <span class="cert-badge icon-violet">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.8 6 6 0 1 0-11.3 2.3A4 4 0 0 0 6 19.5z"/></svg>
+            </span>
+            <div>
+              <span class="cert-date mono">Oct 2025</span>
+              <h3>Getting Started with DevOps on AWS — AWS Training &amp; Certification</h3>
+              <p>Cloud &amp; DevOps foundations on AWS — CI/CD pipelines, infrastructure concepts,
+                 deployment automation and cloud-native best practices for scalable backend
+                 systems.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <p class="section-kicker mono reveal">06. get_in_touch</p>
+        <h2 class="section-title reveal">Let's <span class="grad-text">Connect</span></h2>
+
+        <div class="contact-grid">
+          <!-- Direct contact channels -->
+          <div class="contact-info reveal">
+            <p class="contact-lead">
+              Open to internships, junior roles and collaborations in backend development
+              and data analytics. Drop a message — I usually reply within a day.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <a href="mailto:kushv009@gmail.com">
+                  <span class="contact-ic icon-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+                  <span><small class="mono">email</small>kushv009@gmail.com</span>
+                </a>
+              </li>
+              <li>
+                <a href="tel:+919099496094">
+                  <span class="contact-ic icon-violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+                  <span><small class="mono">phone</small>+91 90994 96094</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/kush-s-vyas/" target="_blank" rel="noopener">
+                  <span class="contact-ic icon-emerald"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></span>
+                  <span><small class="mono">linkedin</small>linkedin.com/in/kush-s-vyas</span>
+                </a>
+              </li>
+              <li>
+                <span class="contact-static">
+                  <span class="contact-ic icon-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                  <span><small class="mono">location</small>Vadodara, Gujarat, India</span>
+                </span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact form (opens the user's mail client via mailto) -->
+          <form class="glass-card contact-form reveal delay-1" id="contactForm" novalidate>
+            <div class="field">
+              <label for="cf-name" class="mono">name</label>
+              <input type="text" id="cf-name" name="name" placeholder="Jane Recruiter" required />
+            </div>
+            <div class="field">
+              <label for="cf-email" class="mono">email</label>
+              <input type="email" id="cf-email" name="email" placeholder="jane@company.com" required />
+            </div>
+            <div class="field">
+              <label for="cf-message" class="mono">message</label>
+              <textarea id="cf-message" name="message" rows="5" placeholder="Hi Kush, we'd love to talk about..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <p class="form-status mono" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="mono">&copy; <span id="year"></span> Kush Vyas — built with <span class="grad-text">&lt;code /&gt;</span> &amp; coffee.</p>
+      <ul class="footer-socials">
+        <li><a href="https://www.linkedin.com/in/kush-s-vyas/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a></li>
+        <li><a href="mailto:kushv009@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a></li>
+        <li><a href="tel:+919099496094" aria-label="Phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
